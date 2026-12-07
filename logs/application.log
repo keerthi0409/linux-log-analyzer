@@ -1,0 +1,10 @@
+2026-12-07 09:00:12 INFO Application started
+2026-12-07 09:05:20 INFO User login successful
+2026-12-07 09:10:45 WARNING Disk usage reached 75%
+2026-12-07 09:15:30 ERROR Database connection failed
+2026-12-07 09:20:10 INFO User logout successful
+2026-12-07 09:25:40 ERROR API request timeout
+2026-12-07 09:30:15 WARNING Memory usage reached 80%
+2026-12-07 09:35:50 ERROR Database connection failed
+2026-12-07 09:40:00 INFO Application stopped
+2026-12-07 10:00:00 ERROR Payment processing failed
