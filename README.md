@@ -8,7 +8,7 @@ The project contains three main directories:
 
 - **logs/** – Contains `application.log`, the input file containing application log entries.
 - **scripts/** – Contains `log_analyzer.sh`, the shell script responsible for analyzing the logs and generating the summary.
-- **reports/** – Contains `error_summary.txt`, which stores the generated analysis report along with its timestamp.
+- **reports/** – Stores the generated analysis report.
 
 The report can be regenerated or appended to an existing report using shell output redirection.
 
@@ -32,26 +32,37 @@ The report can be regenerated or appended to an existing report using shell outp
 
 ### 1. Clone the repository
 
-git clone <your-github-repository-url>
+```bash
+git clone https://github.com/keerthi0409/linux-log-analyzer.git
+```
 
 ### 2. Navigate to the project
 
+```bash
 cd linux-log-analyzer
+```
 
 ### 3. Execute the script
 
+```bash
 bash scripts/log_analyzer.sh
+```
 
 ### 4. Generate the report
 
+```bash
 bash scripts/log_analyzer.sh > reports/error_summary.txt
+```
 
 ### 5. View the report
 
+```bash
 cat reports/error_summary.txt
+```
 
 ## Sample Output
-```
+
+```text
 Report Generated: 07-12-2026 22:03:02
 
 ===== APPLICATION LOG SUMMARY =====
